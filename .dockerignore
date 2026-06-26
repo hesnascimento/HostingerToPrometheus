@@ -1,0 +1,13 @@
+.git
+.agents
+node_modules
+dist
+out
+coverage
+logs
+.env
+.env.*
+*.log
+*.tsbuildinfo
+Dockerfile
+README.md
